@@ -1,0 +1,43 @@
+# Entornos virtuales (uv)
+.venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+uv.lock
+
+# Datos y Modelos (¡Muy importante no subirlos!)
+data/raw/
+data/processed/
+models/
+*.csv
+*.tsv
+*.zip
+*.parquet
+*.pkl
+*.pt
+*.bin
+*.safetensors
+
+# Jupyter Notebooks checkpoints
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Archivos de Mac
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Archivos de Claude Code y Antigravity
+.claude/
+.claude.md
+.claude.json
+claude_skills/
+.vscode/
+.env
+.env.*
+
+# Logs
+*.log
+logs/
